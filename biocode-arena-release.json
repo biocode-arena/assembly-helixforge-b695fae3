@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "b695fae39eeff520704cbaf8e4b2a3f5f0309d2bc29d15faa1255b59f5a4db15",
+  "bench": "assembly",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.170.0",
+    "context": "none",
+    "development_id": "20261128T151309813781_assembly_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "126ec53d9c9d0820210110992e331e2a1074bdee6524c52be1d32fd6b80d5a9d",
+    "mode": "agent",
+    "model": "gpt-5.6-sol",
+    "prompt_sha256": "56835c18b4db744226609cb2f50412f12da320dbe479fdfacb5f0ff2fea12547",
+    "reasoning_effort": "xhigh"
+  },
+  "schema_version": 1,
+  "software": "HelixForge"
+}
